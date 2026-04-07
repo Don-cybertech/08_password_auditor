@@ -147,14 +147,14 @@ python password_auditor.py bulk -f passwords.txt
 
 ## Egwu Donatus Achema
 
-cybersecurity Analyst | Python Developer
+Cybersecurity Analyst | Python Developer
 
-GitHub: @Don-cybertech
+**GitHub**:  [@Don-cybertech](https://github.com/Don-cybertech)  
 
-LinkedIn: (https://www.linkedin.com/in/egwu-donatus-achema-8a9251378/)
+**LinkedIn**: (https://www.linkedin.com/in/egwu-donatus-achema-8a9251378/)
 
-Gmail: (donatusachema@gmail.com)
+**Gmail**: (donatusachema@gmail.com)
 
 Part of: Cybersecurity Portfolio
-**Don Achema** — [@Don-cybertech](https://github.com/Don-cybertech)  
-Cybersecurity Student | Python Security Tools Portfolio
+
+
